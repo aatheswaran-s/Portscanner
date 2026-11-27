@@ -16,13 +16,13 @@ A comprehensive network security tool that combines port scanning, service detec
 
 ```bash
 # Install from GitHub
-pip install git+https://github.com/FANATICAL-SCOUT/Portscanner.git
+pip install git+https://github.com/aatheswaran-s/Portscanner.git
 ```
 
 ### Method 2: Development Installation
 ```bash
 # Clone the repository
-git clone https://github.com/FANATICAL-SCOUT/Portscanner.git
+git clone https://github.com/aatheswaran-s/Portscanner.git
 cd port-scanner
 ```
 
